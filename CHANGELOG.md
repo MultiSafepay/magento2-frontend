@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.2.2] - 2026-11-30
+
+### Changed
+- PLGMAG2V2-922: Bumped minimum required version of `multisafepay/magento2-adminhtml` to `^1.40`
+
 ## [3.2.1] - 2026-11-10
 ### Changed
 - PLGMAG2V2-919: Add Mage-OS to the CI matrix, thanks to @michielgerritsen
